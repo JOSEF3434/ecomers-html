@@ -1,0 +1,25 @@
+# Database configuration
+Config.php
+
+# PHP errors
+error_log
+php_errors.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IDE files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
